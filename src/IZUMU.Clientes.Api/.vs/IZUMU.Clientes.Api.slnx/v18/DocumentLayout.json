@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|c:\\izumu-pruebatecnica\\src\\izumu.clientes.api\\izumu.clientes.api\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|solutionrelative:izumu.clientes.api\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|c:\\izumu-pruebatecnica\\src\\izumu.clientes.api\\izumu.clientes.api\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|solutionrelative:izumu.clientes.api\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|c:\\izumu-pruebatecnica\\src\\izumu.clientes.api\\izumu.clientes.api\\izumu.clientes.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|solutionrelative:izumu.clientes.api\\izumu.clientes.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|c:\\izumu-pruebatecnica\\src\\izumu.clientes.api\\izumu.clientes.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC5ED9D-76F6-4114-A8EB-78C74A1BAB7F}|IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj|solutionrelative:izumu.clientes.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "IZUMU.Clientes.Api\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "IZUMU.Clientes.Api\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwEsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T01:55:22.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "IZUMU.Clientes.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "IZUMU.Clientes.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T01:40:57.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "IZUMU.Clientes.Api\\Models\\Cliente.cs",
+              "ToolTip": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\Models\\Cliente.cs",
+              "RelativeToolTip": "IZUMU.Clientes.Api\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T01:35:56.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IZUMU.Clientes.Api",
+              "DocumentMoniker": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj",
+              "RelativeDocumentMoniker": "IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj",
+              "ToolTip": "C:\\IZUMU-PruebaTecnica\\src\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj",
+              "RelativeToolTip": "IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T01:31:36.945Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

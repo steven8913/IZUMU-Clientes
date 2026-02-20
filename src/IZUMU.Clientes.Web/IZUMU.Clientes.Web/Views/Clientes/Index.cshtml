@@ -1,0 +1,64 @@
+﻿@model List<IZUMU.Clientes.Web.Models.Cliente>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Clientes</h2>
+
+    <a class="btn btn-success" href="/Clientes/Create">
+        + Nuevo Cliente
+    </a>
+</div>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Mensaje"]
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["Error"]
+    </div>
+}
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Documento</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Email</th>
+            <th>Fecha Nacimiento</th>
+            <th>Celular</th>
+            <th style="width:180px">Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.NumeroIdentificacion</td>
+                <td>@c.PrimerNombre @c.SegundoNombre</td>
+                <td>@c.PrimerApellido @c.SegundoApellido</td>
+                <td>@c.Email</td>
+                <td>@c.FechaNacimiento.ToString("dd-MM-yyyy")</td>
+                <td>@c.Celular</td>
+
+                <td class="text-center">
+                    <a class="btn btn-warning btn-sm me-1"
+                           href="/Clientes/Edit/@c.Id">
+                        Editar
+                    </a>
+
+                    <a class="btn btn-danger btn-sm"
+                           href="/Clientes/Delete/@c.Id"
+                           onclick="return confirm('¿Seguro que deseas eliminar este cliente?')">
+                        Eliminar
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

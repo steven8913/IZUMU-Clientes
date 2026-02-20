@@ -1,0 +1,6 @@
+@IZUMU.Clientes.Api_HostAddress = http://localhost:5282
+
+GET {{IZUMU.Clientes.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

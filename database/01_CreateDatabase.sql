@@ -1,0 +1,5 @@
+CREATE DATABASE IZUMU_Clientes;
+GO
+
+USE IZUMU_Clientes;
+GO

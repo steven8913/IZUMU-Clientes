@@ -1,0 +1,81 @@
+﻿@model IZUMU.Clientes.Web.Models.Cliente
+
+<h2>Editar información del cliente</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div class="row">
+
+        <div class="col-md-6">
+            <label>Tipo de identificación</label>
+            <select asp-for="TipoIdentificacionId" class="form-control">
+                <option value="">Seleccione...</option>
+                <option value="1">Cédula</option>
+                <option value="2">Pasaporte</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <label>Número de identificación</label>
+            <input asp-for="NumeroIdentificacion" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Primer Nombre</label>
+            <input asp-for="PrimerNombre" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Segundo Nombre</label>
+            <input asp-for="SegundoNombre" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Primer Apellido</label>
+            <input asp-for="PrimerApellido" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Segundo Apellido</label>
+            <input asp-for="SegundoApellido" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Fecha nacimiento</label>
+            <input asp-for="FechaNacimiento" type="date" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Email</label>
+            <input asp-for="Email" type="email" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Dirección</label>
+            <input asp-for="Direccion" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Celular</label>
+            <input asp-for="Celular" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mt-2">
+            <label>Plan de preferencia</label>
+            <select asp-for="PlanId" class="form-control">
+                <option value="">Seleccione...</option>
+                <option value="1">Plan Básico</option>
+                <option value="2">Plan Premium</option>
+            </select>
+        </div>
+
+    </div>
+
+    <br />
+
+    <button class="btn btn-success">Actualizar</button>
+    <a href="/Clientes" class="btn btn-secondary">Cancelar</a>
+
+</form>

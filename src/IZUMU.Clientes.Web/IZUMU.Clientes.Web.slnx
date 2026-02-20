@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../IZUMU.Clientes.Api/IZUMU.Clientes.Api/IZUMU.Clientes.Api.csproj" />
+  <Project Path="IZUMU.Clientes.Tests/IZUMU.Clientes.Tests.csproj" />
+  <Project Path="IZUMU.Clientes.Web/IZUMU.Clientes.Web.csproj" />
+</Solution>

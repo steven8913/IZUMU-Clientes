@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "IZUMU.Clientes.Web\\IZUMU.Clientes.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api\\IZUMU.Clientes.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
